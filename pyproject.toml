@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "image-sorter"
+version = "1.0.0"
+description = "Terminal-first image organizer using an OpenAI-compatible vision API."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pillow>=10.0",
+    "requests>=2.31",
+    "rich>=13.0",
+    "textual>=0.70",
+]
+
+[project.scripts]
+image-sorter = "image_sorter.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["image_sorter*"]
