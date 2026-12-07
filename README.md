@@ -2,7 +2,7 @@
 
 Video Sorter is a terminal-first video organizer with a full-screen TUI, keyboard navigation, and a searchable command palette. It classifies videos into folders you choose by sampling frames with ffmpeg, sending a contact sheet to an OpenAI-compatible vision model, and then moving (or copying) the file. It has no built-in category list or personal folder taxonomy.
 
-Video Sorter is a fork of Image Sorter and reuses its workflow, resume/undo machinery, and confidence gating. The image tool remains in `image_sorter/` for reference; this package is `video_sorter/`.
+Video Sorter is the repository's only tool: a single `video_sorter/` package providing the TUI, CLI, and pipeline. Resume/undo, log rotation, and confidence gating are built in.
 
 ## Features
 
