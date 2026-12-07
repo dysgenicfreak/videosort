@@ -1,1 +1,10 @@
 -e .
+pillow>=10.0
+requests>=2.31
+rich>=13.0
+textual>=0.70
+# GPU transcription (Section 11). CUDA inference additionally needs a CUDA build
+# of ctranslate2 with cuDNN/cuBLAS on PATH; without it, faster-whisper falls back
+# to CPU only if WHISPER_DEVICE is changed from 'cuda'.
+faster-whisper>=1.0
+ctranslate2>=4.0
