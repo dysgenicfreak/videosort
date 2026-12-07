@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Generated run data (never commit; contains local paths and category labels)
+sort_run.log*
+sort_resume.jsonl
+undo_last_run.jsonl
+retry_queue.jsonl
+run_stats_*.json
+folder_descriptions.json
+rename_resume.jsonl
+rename_undo.jsonl
+rename_failures.jsonl

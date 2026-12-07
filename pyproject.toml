@@ -3,9 +3,9 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "image-sorter"
+name = "video-sorter"
 version = "1.0.0"
-description = "Terminal-first image organizer using an OpenAI-compatible vision API."
+description = "Terminal-first video organizer using an OpenAI-compatible vision API and ffmpeg frame sampling."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
@@ -13,10 +13,16 @@ dependencies = [
     "requests>=2.31",
     "rich>=13.0",
     "textual>=0.70",
+    "faster-whisper>=1.0",
 ]
 
+[project.optional-dependencies]
+# faster-whisper GPU inference needs a CUDA build of ctranslate2 plus cuDNN/cuBLAS
+# runtime libraries; on CPU-only machines install without this extra.
+cuda = ["ctranslate2>=4.0"]
+
 [project.scripts]
-image-sorter = "image_sorter.cli:main"
+video-sorter = "video_sorter.cli:main"
 
 [tool.setuptools.packages.find]
-include = ["image_sorter*"]
+include = ["video_sorter*"]
